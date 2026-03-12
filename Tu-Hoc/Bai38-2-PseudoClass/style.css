@@ -1,0 +1,15 @@
+* {
+  color: red !important;
+}
+
+h1 {
+  color: blue;
+}
+/* class -pseudo class */
+.demo {
+  color: red;
+}
+/* id */
+#theh1 {
+  color: yellow;
+}

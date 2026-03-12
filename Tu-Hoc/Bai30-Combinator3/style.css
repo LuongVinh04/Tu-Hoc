@@ -1,0 +1,16 @@
+/* /* div p {
+  color: blue;
+}
+.loichuc p {
+  font-size: 30px;
+} */
+/* div > p {
+  color: red;
+}
+block p {
+  color: blue;
+} */
+/* dung sat ngay sau dung + */
+h1 + h2 {
+  color: red;
+}

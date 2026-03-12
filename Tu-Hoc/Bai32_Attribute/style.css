@@ -1,0 +1,6 @@
+[title*="tuhoc.cc"] {
+  color: red;
+}
+[title^="pic"] {
+  color: pink;
+}

@@ -1,0 +1,28 @@
+/* .di_chuot:hover { tac dong len selector khi di chuot qua
+  color: red;
+  font-size: 30px;
+} */
+/* .di_chuot:active { tac dong len selector khi nhan vao
+  color: red;
+  font-size: 50px;
+} */
+.click_me:link {
+  color: chocolate;
+}
+
+.click_me:visited {
+  color: black;
+}
+.div_elm:empty {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+}
+.div_elm {
+  width: 200px;
+  height: 200px;
+  background-color: red;
+}
+h2:target {
+  color: blue;
+}

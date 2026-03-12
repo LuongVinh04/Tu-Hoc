@@ -1,0 +1,12 @@
+h1 {
+  /* mau chu */
+  color: blueviolet;
+  /* kieu chu */
+  font-style: italic;
+  /* font chu */
+  font-family: Arial, Helvetica, sans-serif;
+  /* chuyen doi viet hoa bviet thuong */
+  text-transform: lowercase;
+  text-align: center;
+  font-size: 40px;
+}

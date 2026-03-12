@@ -1,0 +1,12 @@
+img {
+  transition: 1.5s;
+}
+
+input:checked ~ img {
+  /* 1 neu muon bat mat khoi giao dien */
+  display: none;
+  /* bien khoi giao din nhung van chiem vi tri */
+  visibility: hidden;
+  /*  */
+  /* opacity: 0; */
+}

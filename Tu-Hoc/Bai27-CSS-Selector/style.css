@@ -1,0 +1,21 @@
+p {
+  color: red;
+  font-size: 20px;
+}
+h1 {
+  color: blue;
+}
+#line3 {
+  color: green;
+  font-weight: bold;
+}
+#line4 {
+  color: yellow;
+}
+.hi {
+  font-style: italic;
+}
+.item_ul_1 {
+  color: black;
+  list-style: none;
+}
